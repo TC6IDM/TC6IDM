@@ -11,12 +11,7 @@
 
 I'm a new grad software engineer in Woodbridge, Ontario, currently at FDM Group. I build games, apps and tools, from the maths and the data model through to the last screen. My two biggest projects live in private repos, so my [portfolio](https://tc6idm.github.io) shows them running.
 
-<p>
-  <a href="https://tc6idm.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><img src="assets/portfolio-light.svg" alt="Portfolio" height="40"></picture></a>&nbsp;
-  <a href="https://www.linkedin.com/in/andrewtissi"><img src="assets/linkedin.svg" alt="LinkedIn" height="40"></a>&nbsp;
-  <a href="mailto:tcand6@gmail.com"><img src="assets/email.svg" alt="Email" height="40"></a>&nbsp;
-  <a href="https://github.com/TC6IDM/TC6IDM/raw/main/Andrew_Tissi_Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/resume-dark.svg"><img src="assets/resume-light.svg" alt="Download my resume (PDF)" height="40"></picture></a>
-</p>
+<p><a href="https://tc6idm.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><img src="assets/portfolio-light.svg" alt="Portfolio" width="25%"></picture></a><a href="https://www.linkedin.com/in/andrewtissi"><img src="assets/linkedin.svg" alt="LinkedIn" width="25%"></a><a href="mailto:tcand6@gmail.com"><img src="assets/email.svg" alt="Email" width="25%"></a><a href="https://github.com/TC6IDM/TC6IDM/raw/main/Andrew_Tissi_Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/resume-dark.svg"><img src="assets/resume-light.svg" alt="Download my resume (PDF)" width="25%"></picture></a></p>
 
 ### Experience and education
 
