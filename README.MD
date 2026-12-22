@@ -9,12 +9,21 @@
 
 # Hi, I'm Andrew
 
-I'm a new grad software engineer who builds games, apps and tools, from the maths and the data model through to the last screen. My two biggest projects live in private repos, so my [portfolio](https://tc6idm.github.io) shows them running.
+I'm a new grad software engineer in Woodbridge, Ontario, currently at FDM Group. I build games, apps and tools, from the maths and the data model through to the last screen. My two biggest projects live in private repos, so my [portfolio](https://tc6idm.github.io) shows them running.
 
 <p>
   <a href="https://tc6idm.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><img src="assets/portfolio-light.svg" alt="Portfolio" height="40"></picture></a>&nbsp;
-  <a href="mailto:tcand6@gmail.com"><img src="assets/email.svg" alt="Email" height="40"></a>
+  <a href="https://www.linkedin.com/in/andrewtissi"><img src="assets/linkedin.svg" alt="LinkedIn" height="40"></a>&nbsp;
+  <a href="mailto:tcand6@gmail.com"><img src="assets/email.svg" alt="Email" height="40"></a>&nbsp;
+  <a href="https://github.com/TC6IDM/TC6IDM/raw/main/Andrew_Tissi_Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/resume-dark.svg"><img src="assets/resume-light.svg" alt="Download my resume (PDF)" height="40"></picture></a>
 </p>
+
+### Experience and education
+
+- **FDM Group**, now
+- **theScore / ESPN BET**, QA Analyst co-op, 2025
+- **Natural Resources Canada**, Software Developer co-op, 2024, and Web Application Developer co-op, 2023
+- **York University**, B.Eng. Software Engineering (Big Data), 2026
 
 ### What I work with
 
