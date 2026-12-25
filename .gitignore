@@ -1,0 +1,5 @@
+# Each computer's own Claude Code settings (this one holds the path to docs/claude-memory)
+.claude/settings.local.json
+# Browser and research scratch: `git add -A` in a sprint must not pick them up
+.playwright-cli/
+.research/
