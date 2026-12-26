@@ -61,7 +61,7 @@ Keeps Spotify, YouTube and SoundCloud playlists as tagged songs in a folder on y
 
 <br>
 
-<a href="https://github.com/TC6IDM/claude-workflow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/claude-workflow-dark.webp"><img src="assets/claude-workflow-light.webp" alt="claude-workflow, one real night: one green light for each commit by the hour, two red bars where it stopped at the usage limit, and a signal showing green" width="100%"></picture></a>
+<a href="https://github.com/TC6IDM/claude-workflow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/claude-workflow-dark.webp"><img src="assets/claude-workflow-light.webp" alt="claude-workflow, one real night: one green light for each commit by the hour, two red bars where it stopped at the usage limit, and the project's logo, a signal showing green" width="100%"></picture></a>
 
 ### claude-workflow
 
